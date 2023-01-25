@@ -1,1 +1,1 @@
-Welcome to the SEC-480-Sebastian wiki!
+Week 1 and Week 2 
