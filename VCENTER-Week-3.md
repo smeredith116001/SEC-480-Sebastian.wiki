@@ -17,4 +17,26 @@ Select Install
 ![image](https://user-images.githubusercontent.com/63372239/217337899-f7efad25-5fac-4c2b-b4d6-ebf2df42b633.png)
 
 
-Selec
+Follow through all the pages until you get to this one and fill out the corresponding information based on you ESXI host
+
+![image](https://user-images.githubusercontent.com/63372239/217374166-9d7673ba-d49c-4d2a-b262-8ba5f11797ca.png)
+
+Fill in accordingly
+
+![image](https://user-images.githubusercontent.com/63372239/217374539-69d66526-4150-4963-8b49-83e2b1d15efb.png)
+
+Select Tiny
+
+![image](https://user-images.githubusercontent.com/63372239/217374591-445f467e-1b4c-4bc9-b893-bd6846a80be4.png)
+
+Leave Default Store and select Enable Thin Disk Mode 
+
+![image](https://user-images.githubusercontent.com/63372239/217374710-72878feb-1cfb-4ca0-a5f8-7d314d04f146.png)
+
+Fill out information
+
+![image](https://user-images.githubusercontent.com/63372239/217374983-abc84dbf-f33b-4852-b596-b4349aac6faa.png)
+
+
+
+
