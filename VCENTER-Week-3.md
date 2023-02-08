@@ -37,6 +37,14 @@ Fill out information
 
 ![image](https://user-images.githubusercontent.com/63372239/217374983-abc84dbf-f33b-4852-b596-b4349aac6faa.png)
 
+Click Setup after the process finishes 
+
+![image](https://user-images.githubusercontent.com/63372239/217593668-38ff6d24-1e2a-4624-b787-7969f3a0429b.png)
+
+Set up accordingly and Finish and Deploy
+
+
+
 
 
 
