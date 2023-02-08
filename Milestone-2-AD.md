@@ -18,4 +18,18 @@ After this finishes downloading then run
 
 Install-ADDSForest -DomainName sebastian.local -InstallDNS
 
-You would then need to create the records which I was not able to access past this point 
+DHCP 
+
+Install-WindowsFeature DHCP -IncludeManagementTools 
+
+Netsh dhcp add securitygroups
+
+Add-DHCPServerv4Scope -Name "Scope" -StartRange "10.0.7.100" -EndRange "10.0.7.150" -SubnetMask -State Active 
+
+Set-DhcpServerv4OptionValue -ScopeID 10.0.17.0 -DnsDomain sebastian.local -DnsServer 10.0.17.4 -Router 10.0.17.2
+
+Add-DhcpServerInDC -DnsName sebastian.local -IpAddress 10.0.17.4
+
+Set-DnsServer -IP address 10.0.17.4
+
+Add-DnsServerResourceRecordA -Name "vcenter.sebastian.local" -ZoneName "sebastian.local" -IpAddress "10.0.17.3"
