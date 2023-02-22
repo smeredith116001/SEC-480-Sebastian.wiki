@@ -16,6 +16,15 @@ Afterward, run this command on Xubuntu-wan to get the cert
 
 Make sure to run this command as root, Sudo does not seem to work for some reason 
 
+Afterward, navigate to vcenter and move to the administrator tab, Go into the single sign section and go into configuration, You will use this section for both joining the domain and SSO
+
+IMPORTANT NOTE: Before you continue with this section ensure that your time is set correctly via Vcenter Server Management Interface. Ensure that the server is setup with the NTP time pool or it wont work
+
+Under Active Directory hit join domain and fill in the corresponding credentials 
+
+
+
+Afterward, head back into ESXI and reboot the Vcenter box. This will take a little while to get back fully running so do not panic if you cant access anything in Vcenter for around 10 mins 
 
 Edit config for SSO
 
