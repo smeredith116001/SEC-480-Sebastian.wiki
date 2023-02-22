@@ -28,4 +28,5 @@ Afterward, head back into ESXI and reboot the Vcenter box. This will take a litt
 
 Edit config for SSO
 
-![image](https://user-images.githubusercontent.com/63372239/220679278-fedf1acb-10e5-40ac-8e55-a05c1aaa5941.png)
+![image](https://user-images.githubusercontent.com/63372239/220697292-540eb2fc-469c-4e95-98ff-e9ddcdfebae2.png)
+
