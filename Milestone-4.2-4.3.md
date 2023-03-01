@@ -18,11 +18,17 @@ host_key_checking = false
 
 EOF
 
+END OF SCRIPT
+
 Then log out and log back in and run these commands 
 
 sudo snap install powershell --classic
+
 pwsh
+
 Write-Host $PSVersionTable
+
+END OF COMMANDS
 
 After Install this module on pwsh
 
