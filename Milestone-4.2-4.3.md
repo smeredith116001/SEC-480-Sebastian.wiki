@@ -1,13 +1,21 @@
 Run this script 
 
 sudo apt install sshpass python3-paramiko git -y
+
 sudo apt-add-repository ppa:ansible/ansible -y
+
 sudo apt update -y
+
 sudo apt install ansible -y
+
 ansible --version
-cat >> ~/.ansible.cfg << EOF                                                               
+
+cat >> ~/.ansible.cfg << EOF   
+                                                            
 [defaults]
+
 host_key_checking = false
+
 EOF
 
 Then log out and log back in and run these commands 
