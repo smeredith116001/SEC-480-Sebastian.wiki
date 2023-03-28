@@ -22,4 +22,9 @@ Outline for installation:
 
 8: Configure afterward which the guide gets into more depth and a lot of it requires specifics that I will be able to better understand once I am doing it 
 
+9: For the agent, the name is different for Splunk but I found an additional source that goes more in-depth with the agent installation 
+
+https://docs.pingidentity.com/r/en-us/pingintelligence-44/eng1564008975198
+
+
 Extra: I can also install Splunk via the command line which may be more manageable for ansible and help with some of the GUI limitations via the guide page 
